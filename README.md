@@ -1,5 +1,7 @@
 # k3s-sentinel
 
+> Status: design phase. Implementation in progress — layout below is the target architecture.
+
 A lightweight, cloud-native diagnostic agent and automation service written in Go for local Kubernetes (k3s) clusters.
 
 ## Overview
@@ -15,11 +17,13 @@ A lightweight, cloud-native diagnostic agent and automation service written in G
 ## Quickstart
 
 Run locally:
+
 ```bash
 go run ./cmd/sentinel
 ```
 
 Run tests:
+
 ```bash
 go test ./...
 ```
